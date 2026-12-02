@@ -1,0 +1,260 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fb;
+    color: #222222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #075bbb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #003f88;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    margin: 25px 0;
+    padding: 40px 30px;
+    border: 1px solid #d8e0e8;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+section h2 {
+    color: #075bbb;
+    margin-bottom: 20px;
+}
+
+.profile-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #075bbb;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+}
+
+hr {
+    border: 0;
+    border-top: 2px solid #075bbb;
+    margin: 30px 0;
+}
+
+table {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #075bbb;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #075bbb;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eaf2fb;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+tbody tr:hover {
+    background-color: #d5e7fa;
+}
+
+.project-card {
+    background-color: #f8fbff;
+    border: 1px solid #d8e0e8;
+    border-left: 5px solid #075bbb;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 650px;
+    text-align: left;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card h3 {
+    color: #075bbb;
+    margin-bottom: 10px;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+form {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    background-color: #f8fbff;
+    border: 1px solid #d8e0e8;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab7c4;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #075bbb;
+    box-shadow: 0 0 5px rgba(7, 91, 187, 0.3);
+}
+
+button {
+    background-color: #075bbb;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #003f88;
+    transform: translateY(-2px);
+}
+
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #075bbb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: #003f88;
+}
+
+footer {
+    background-color: #075bbb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+    }
+
+    .back-to-top {
+        right: 10px;
+        bottom: 10px;
+        padding: 10px 12px;
+    }
+}
